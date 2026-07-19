@@ -1,0 +1,4 @@
+v1.2.6
+
+Source archive:
+https://github.com/jiixyj/libebur128/archive/refs/tags/v1.2.6.tar.gz
